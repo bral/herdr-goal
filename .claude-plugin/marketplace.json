@@ -3,13 +3,15 @@
   "name": "herdr-goal",
   "description": "Multi-agent Goal coordination workflow for Herdr panes with Claude and Codex.",
   "owner": {
-    "name": "herdr-goal"
+    "name": "bral",
+    "url": "https://github.com/bral"
   },
   "plugins": [
     {
       "name": "herdr-goal",
       "description": "Coordinate multi-slice engineering goals across Claude and Codex workers in Herdr panes with shape-first iteration, risk tiers, and single-pass cross-vendor review.",
       "source": "./",
+      "repository": "https://github.com/bral/herdr-goal",
       "category": "productivity"
     }
   ]

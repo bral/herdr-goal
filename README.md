@@ -25,18 +25,16 @@ One coordinator agent in a Herdr pane owns a task end-to-end: writes falsifiable
 
 ## Install
 
-Replace `<OWNER>/herdr-goal` below with your repository slug once published.
-
 ### Option 1: Hand it to your agent (easiest)
 
 Paste this into Claude Code, Codex, or any coding agent:
 
-> Install the `herdr-goal` skill from `https://github.com/<OWNER>/herdr-goal`: clone it to a temp directory, run `./install.sh --target claude` (or `--target all` if I use both Claude and Codex), and verify `~/.config/herdr-goal/Repos.md` was created. Then help me add my current repository to `~/.config/herdr-goal/Repos.md`.
+> Install the `herdr-goal` skill from `https://github.com/bral/herdr-goal`: clone it to a temp directory, run `./install.sh --target claude` (or `--target all` if I use both Claude and Codex), and verify `~/.config/herdr-goal/Repos.md` was created. Then help me add my current repository to `~/.config/herdr-goal/Repos.md`.
 
 ### Option 2: `skills` CLI (cross-agent)
 
 ```bash
-npx skills add <OWNER>/herdr-goal
+npx skills add bral/herdr-goal
 ```
 
 Then initialize your config directory:
@@ -51,7 +49,7 @@ mkdir -p ~/.config/herdr-goal
 Inside Claude Code:
 
 ```
-/plugin marketplace add <OWNER>/herdr-goal
+/plugin marketplace add bral/herdr-goal
 /plugin install herdr-goal@herdr-goal
 ```
 
@@ -60,7 +58,7 @@ Then copy `templates/Repos.md` and `templates/Estimates.json` to `~/.config/herd
 ### Option 4: Manual / Script
 
 ```bash
-git clone https://github.com/<OWNER>/herdr-goal.git
+git clone https://github.com/bral/herdr-goal.git
 cd herdr-goal
 ./install.sh --target claude   # or: --target codex | --target agents | --target all
 ```
