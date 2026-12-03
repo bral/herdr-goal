@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "herdr-goal",
+  "description": "Multi-agent Goal coordination workflow for Herdr panes with Claude and Codex.",
+  "owner": {
+    "name": "herdr-goal"
+  },
+  "plugins": [
+    {
+      "name": "herdr-goal",
+      "description": "Coordinate multi-slice engineering goals across Claude and Codex workers in Herdr panes with shape-first iteration, risk tiers, and single-pass cross-vendor review.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

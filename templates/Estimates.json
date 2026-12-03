@@ -1,0 +1,12 @@
+{
+  "threshold": {
+    "wall_min": null,
+    "tokens": null
+  },
+  "calibration": {
+    "time": 1.0,
+    "tokens": 1.0,
+    "runs": 0,
+    "updated": null
+  }
+}

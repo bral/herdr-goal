@@ -1,0 +1,15 @@
+{
+  "name": "herdr-goal",
+  "version": "1.0.0",
+  "description": "Multi-agent Goal coordination workflow for Herdr panes: shape-first UI iteration, L/M/H risk tiers, single-pass cross-vendor adversarial review (Claude + Codex), evidence-gated integration, and session/cost tooling.",
+  "license": "MIT",
+  "keywords": [
+    "herdr",
+    "claude-code",
+    "codex",
+    "multi-agent",
+    "code-review",
+    "workflow",
+    "skill"
+  ]
+}
